@@ -4460,7 +4460,7 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 12,2022,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,205,4716501,Wine,FALSE
 12,2022,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,7532,1110283397,Wine,FALSE
 12,2022,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,7532,1110283397,Wine,FALSE
-12,2022,01-Count of IMs,01-Count of IMs,Number of Industry Members,9360,9360,Wine,FALSE
+12,2022,01-Count of IMs,01-Count of IMs,Number of Industry Members,9361,9361,Wine,FALSE
 12,2022,1-Production,1-Production,1-Low Alcohol %,5863,144714188,Wine,FALSE
 12,2022,1-Production,1-Production,2-Medium and High Alcohol %,781,6517450,Wine,FALSE
 12,2022,1-Production,1-Production,4-Artificially Carbonated Wine,183,182343,Wine,FALSE
@@ -4623,74 +4623,74 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 4,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,126,3855909,Wine,FALSE
 4,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,981,184673181,Wine,FALSE
 4,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1212,788140065,Wine,FALSE
-5,2023,1-Production,0-Category Total,1-Production,517,15686144,Wine,FALSE
-5,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,957,46788411,Wine,FALSE
-5,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,957,46788411,Wine,FALSE
-5,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,435,10449848,Wine,FALSE
+5,2023,1-Production,0-Category Total,1-Production,518,15705942,Wine,FALSE
+5,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,958,46806155,Wine,FALSE
+5,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,958,46806155,Wine,FALSE
+5,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,436,10449849,Wine,FALSE
 5,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,120,4683993,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1369,930332941,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1369,930332941,Wine,FALSE
-5,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,1583,1583,Wine,FALSE
-5,2023,1-Production,1-Production,1-Low Alcohol %,479,6155145,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1370,930674515,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1370,930674515,Wine,FALSE
+5,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,1584,1584,Wine,FALSE
+5,2023,1-Production,1-Production,1-Low Alcohol %,480,6169074,Wine,FALSE
 5,2023,1-Production,1-Production,2-Medium and High Alcohol %,134,4229614,Wine,FALSE
-5,2023,1-Production,1-Production,4-Artificially Carbonated Wine,26,142685,Wine,FALSE
-5,2023,1-Production,1-Production,5-Sparkling Wine,40,3085464,Wine,FALSE
+5,2023,1-Production,1-Production,4-Artificially Carbonated Wine,27,148310,Wine,FALSE
+5,2023,1-Production,1-Production,5-Sparkling Wine,41,3085709,Wine,FALSE
 5,2023,1-Production,1-Production,6-Hard Cider,63,2073236,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,909,40908342,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,247,696071,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,102,259878,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,217,1956958,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,910,40924676,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,248,696263,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,103,260916,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,218,1957138,Wine,FALSE
 5,2023,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,101,2967163,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,937,46243742,Wine,FALSE
-5,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,54,544669,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,938,46261309,Wine,FALSE
+5,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,55,544846,Wine,FALSE
 5,2023,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,405,5937392,Wine,FALSE
-5,2023,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,84,4057913,Wine,FALSE
+5,2023,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,85,4057913,Wine,FALSE
 5,2023,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,91,36286,Wine,FALSE
 5,2023,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,29,418258,Wine,FALSE
 5,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,108,2665924,Wine,FALSE
 5,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,20,2018069,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1318,885815788,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,569,11823785,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1319,886131067,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,570,11838940,Wine,FALSE
 5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,50,2011356,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,117,1306360,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,337,24856558,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,118,1316550,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,338,24857507,Wine,FALSE
 5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,131,4519095,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,984,193921542,Wine,FALSE
-5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1210,736411399,Wine,FALSE
-6,2023,1-Production,0-Category Total,1-Production,1220,16548190,Wine,FALSE
-6,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2433,59021645,Wine,FALSE
-6,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2433,59021645,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,985,194013402,Wine,FALSE
+5,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1211,736661113,Wine,FALSE
+6,2023,1-Production,0-Category Total,1-Production,1221,16587031,Wine,FALSE
+6,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2434,59031818,Wine,FALSE
+6,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2434,59031818,Wine,FALSE
 6,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,841,12371863,Wine,FALSE
 6,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,137,5613714,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3177,914667187,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3177,914667187,Wine,FALSE
-6,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,3760,3760,Wine,FALSE
-6,2023,1-Production,1-Production,1-Low Alcohol %,1047,7889027,Wine,FALSE
-6,2023,1-Production,1-Production,2-Medium and High Alcohol %,240,2815233,Wine,FALSE
-6,2023,1-Production,1-Production,4-Artificially Carbonated Wine,80,159682,Wine,FALSE
-6,2023,1-Production,1-Production,5-Sparkling Wine,119,2728465,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3178,915044534,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3178,915044534,Wine,FALSE
+6,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,3761,3761,Wine,FALSE
+6,2023,1-Production,1-Production,1-Low Alcohol %,1048,7923680,Wine,FALSE
+6,2023,1-Production,1-Production,2-Medium and High Alcohol %,241,2815233,Wine,FALSE
+6,2023,1-Production,1-Production,4-Artificially Carbonated Wine,81,163747,Wine,FALSE
+6,2023,1-Production,1-Production,5-Sparkling Wine,120,2728588,Wine,FALSE
 6,2023,1-Production,1-Production,6-Hard Cider,289,2955783,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2236,51611660,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,511,774517,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,255,387739,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,454,2217950,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2237,51621233,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,512,774670,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,256,388056,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,455,2218081,Wine,FALSE
 6,2023,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,417,4029779,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2309,56792886,Wine,FALSE
-6,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,231,2228759,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2310,56803049,Wine,FALSE
+6,2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,232,2228769,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,777,7899644,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,179,3914056,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,183,65907,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,85,492256,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,122,2613250,Wine,FALSE
 6,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,3000464,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,3006,867677215,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1061,12049226,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,3007,868024722,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1062,12064188,Wine,FALSE
 6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,81,1882333,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,248,1256802,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,612,26231497,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,249,1270740,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,613,26232437,Wine,FALSE
 6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,413,5570114,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1975,199692036,Wine,FALSE
-6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2854,714975150,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1976,199813937,Wine,FALSE
+6,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2855,715230596,Wine,FALSE
 7,2023,1-Production,0-Category Total,1-Production,450,11573570,Wine,FALSE
 7,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,932,45110376,Wine,FALSE
 7,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,932,45110376,Wine,FALSE
@@ -4832,8 +4832,8 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 11,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,837,51266440,Wine,FALSE
 11,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,399,12831964,Wine,FALSE
 11,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,115,5387134,Wine,FALSE
-11,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1358,971103773,Wine,FALSE
-11,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1358,971103773,Wine,FALSE
+11,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1358,971103774,Wine,FALSE
+11,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1358,971103774,Wine,FALSE
 11,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,1578,1578,Wine,FALSE
 11,2023,1-Production,1-Production,1-Low Alcohol %,650,156743744,Wine,FALSE
 11,2023,1-Production,1-Production,2-Medium and High Alcohol %,121,4079109,Wine,FALSE
@@ -4853,23 +4853,23 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 11,2023,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 11,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,100,2932482,Wine,FALSE
 11,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,23,2454652,Wine,FALSE
-11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1306,927811218,Wine,FALSE
+11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1306,927811219,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,550,13043721,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,57,1639341,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,123,1176914,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,340,23557250,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,132,3875330,Wine,FALSE
-11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,953,188362005,Wine,FALSE
+11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,953,188362006,Wine,FALSE
 11,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1204,782741768,Wine,FALSE
-12,2023,1-Production,0-Category Total,1-Production,6324,215436954,Wine,FALSE
+12,2023,1-Production,0-Category Total,1-Production,6325,215455836,Wine,FALSE
 12,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,6205,63302796,Wine,FALSE
 12,2023,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,6205,63302796,Wine,FALSE
 12,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,2965,12962140,Wine,FALSE
 12,2023,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,167,4364674,Wine,FALSE
-12,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,7511,1151777074,Wine,FALSE
-12,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,7511,1151777074,Wine,FALSE
-12,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,9475,9475,Wine,FALSE
-12,2023,1-Production,1-Production,1-Low Alcohol %,5881,205577551,Wine,FALSE
+12,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,7512,1151801225,Wine,FALSE
+12,2023,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,7512,1151801225,Wine,FALSE
+12,2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,9479,9479,Wine,FALSE
+12,2023,1-Production,1-Production,1-Low Alcohol %,5882,205596433,Wine,FALSE
 12,2023,1-Production,1-Production,2-Medium and High Alcohol %,699,3907206,Wine,FALSE
 12,2023,1-Production,1-Production,4-Artificially Carbonated Wine,168,174690,Wine,FALSE
 12,2023,1-Production,1-Production,5-Sparkling Wine,306,1463100,Wine,FALSE
@@ -4887,22 +4887,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 12,2023,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,304,576888,Wine,FALSE
 12,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,152,2020500,Wine,FALSE
 12,2023,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,23,2344175,Wine,FALSE
-12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,7120,1104857818,Wine,FALSE
+12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,7121,1104881969,Wine,FALSE
 12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1830,13527838,Wine,FALSE
 12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,122,1763723,Wine,FALSE
 12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,403,1310550,Wine,FALSE
 12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,1008,23973241,Wine,FALSE
 12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,938,6343903,Wine,FALSE
-12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4582,185166256,Wine,FALSE
-12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6676,966610818,Wine,FALSE
+12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4583,185167522,Wine,FALSE
+12,2023,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6677,966633703,Wine,FALSE
 1,2024,1-Production,0-Category Total,1-Production,596,61273900,Wine,FALSE
 1,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,868,48351521,Wine,FALSE
 1,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,868,48351521,Wine,FALSE
 1,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,404,12634454,Wine,FALSE
 1,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,113,5020100,Wine,FALSE
-1,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1366,1092417749,Wine,FALSE
-1,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1366,1092417749,Wine,FALSE
-1,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1578,1578,Wine,FALSE
+1,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1367,1092446632,Wine,FALSE
+1,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1367,1092446632,Wine,FALSE
+1,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1579,1579,Wine,FALSE
 1,2024,1-Production,1-Production,1-Low Alcohol %,552,54204548,Wine,FALSE
 1,2024,1-Production,1-Production,2-Medium and High Alcohol %,128,3356208,Wine,FALSE
 1,2024,1-Production,1-Production,4-Artificially Carbonated Wine,18,100062,Wine,FALSE
@@ -4921,22 +4921,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 1,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 1,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,101,2141441,Wine,FALSE
 1,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,18,2878659,Wine,FALSE
-1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1311,1051056221,Wine,FALSE
+1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1312,1051085104,Wine,FALSE
 1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,553,11969229,Wine,FALSE
 1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,57,1883482,Wine,FALSE
 1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,118,1159370,Wine,FALSE
 1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,334,22355368,Wine,FALSE
 1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,140,3994079,Wine,FALSE
-1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,946,170217015,Wine,FALSE
-1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1218,922200735,Wine,FALSE
+1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,947,170218281,Wine,FALSE
+1,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1219,922228352,Wine,FALSE
 2,2024,1-Production,0-Category Total,1-Production,534,38785479,Wine,FALSE
 2,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,895,47392939,Wine,FALSE
 2,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,895,47392939,Wine,FALSE
 2,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,422,13335814,Wine,FALSE
 2,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,111,5018102,Wine,FALSE
-2,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1357,1073498658,Wine,FALSE
-2,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1357,1073498658,Wine,FALSE
-2,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1559,1559,Wine,FALSE
+2,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1358,1073525960,Wine,FALSE
+2,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1358,1073525960,Wine,FALSE
+2,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1560,1560,Wine,FALSE
 2,2024,1-Production,1-Production,1-Low Alcohol %,502,31270740,Wine,FALSE
 2,2024,1-Production,1-Production,2-Medium and High Alcohol %,114,3621186,Wine,FALSE
 2,2024,1-Production,1-Production,4-Artificially Carbonated Wine,25,129344,Wine,FALSE
@@ -4955,33 +4955,33 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 2,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,27,331058,Wine,FALSE
 2,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,99,2144185,Wine,FALSE
 2,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,20,2873917,Wine,FALSE
-2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1307,1032540977,Wine,FALSE
+2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1308,1032568279,Wine,FALSE
 2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,551,11227871,Wine,FALSE
 2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,61,2092542,Wine,FALSE
 2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,116,1116544,Wine,FALSE
 2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,332,22366206,Wine,FALSE
 2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,128,4154518,Wine,FALSE
-2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,951,169809430,Wine,FALSE
-2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1204,903689228,Wine,FALSE
+2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,952,169810665,Wine,FALSE
+2,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1205,903715295,Wine,FALSE
 3,2024,1-Production,0-Category Total,1-Production,1346,34048396,Wine,FALSE
-3,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2422,52965846,Wine,FALSE
-3,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2422,52965846,Wine,FALSE
+3,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2421,52965561,Wine,FALSE
+3,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2421,52965561,Wine,FALSE
 3,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,812,12734190,Wine,FALSE
 3,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,132,4933527,Wine,FALSE
-3,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3212,1096344589,Wine,FALSE
-3,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3212,1096344589,Wine,FALSE
-3,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3825,3825,Wine,FALSE
+3,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3213,1096372425,Wine,FALSE
+3,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3213,1096372425,Wine,FALSE
+3,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3826,3826,Wine,FALSE
 3,2024,1-Production,1-Production,1-Low Alcohol %,1162,25801585,Wine,FALSE
 3,2024,1-Production,1-Production,2-Medium and High Alcohol %,204,3360521,Wine,FALSE
 3,2024,1-Production,1-Production,4-Artificially Carbonated Wine,66,154265,Wine,FALSE
 3,2024,1-Production,1-Production,5-Sparkling Wine,108,2120416,Wine,FALSE
 3,2024,1-Production,1-Production,6-Hard Cider,291,2611609,Wine,FALSE
-3,2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2194,46941513,Wine,FALSE
+3,2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2193,46941228,Wine,FALSE
 3,2024,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,485,792373,Wine,FALSE
 3,2024,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,254,287890,Wine,FALSE
 3,2024,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,453,1666996,Wine,FALSE
 3,2024,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,423,3277074,Wine,FALSE
-3,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2295,51135501,Wine,FALSE
+3,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2294,51135215,Wine,FALSE
 3,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,237,1830346,Wine,FALSE
 3,2024,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,738,7006684,Wine,FALSE
 3,2024,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,146,5167711,Wine,FALSE
@@ -4989,22 +4989,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 3,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 3,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,119,2318739,Wine,FALSE
 3,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,25,2614788,Wine,FALSE
-3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,3038,1045693370,Wine,FALSE
+3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,3039,1045721205,Wine,FALSE
 3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1038,12068643,Wine,FALSE
 3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,94,2307437,Wine,FALSE
 3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,246,1277271,Wine,FALSE
 3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,646,29305938,Wine,FALSE
 3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,419,5691930,Wine,FALSE
-3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1944,185411953,Wine,FALSE
-3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2883,910932637,Wine,FALSE
+3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1946,185416300,Wine,FALSE
+3,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2884,910956125,Wine,FALSE
 4,2024,1-Production,0-Category Total,1-Production,509,20442181,Wine,FALSE
 4,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,905,45821346,Wine,FALSE
 4,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,905,45821346,Wine,FALSE
 4,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,415,12272951,Wine,FALSE
 4,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,125,5692811,Wine,FALSE
-4,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1343,1016628064,Wine,FALSE
-4,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1343,1016628064,Wine,FALSE
-4,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1545,1545,Wine,FALSE
+4,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1344,1016652430,Wine,FALSE
+4,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1344,1016652430,Wine,FALSE
+4,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1546,1546,Wine,FALSE
 4,2024,1-Production,1-Production,1-Low Alcohol %,471,12439897,Wine,FALSE
 4,2024,1-Production,1-Production,2-Medium and High Alcohol %,118,2896958,Wine,FALSE
 4,2024,1-Production,1-Production,4-Artificially Carbonated Wine,19,109013,Wine,FALSE
@@ -5023,22 +5023,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 4,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,24,563490,Wine,FALSE
 4,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,109,2204704,Wine,FALSE
 4,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,28,3488107,Wine,FALSE
-4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1293,974693583,Wine,FALSE
+4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1294,974717949,Wine,FALSE
 4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,533,10181863,Wine,FALSE
 4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,60,2716483,Wine,FALSE
 4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1204260,Wine,FALSE
 4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,332,23617440,Wine,FALSE
 4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,128,4214435,Wine,FALSE
-4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,940,174038180,Wine,FALSE
-4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1182,842589884,Wine,FALSE
+4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,941,174039415,Wine,FALSE
+4,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1183,842613015,Wine,FALSE
 5,2024,1-Production,0-Category Total,1-Production,490,17622323,Wine,FALSE
 5,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,923,47153859,Wine,FALSE
 5,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,923,47153859,Wine,FALSE
 5,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,418,15673123,Wine,FALSE
 5,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,108,6472717,Wine,FALSE
-5,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1329,978231061,Wine,FALSE
-5,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1329,978231061,Wine,FALSE
-5,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1551,1551,Wine,FALSE
+5,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1330,978255404,Wine,FALSE
+5,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1330,978255404,Wine,FALSE
+5,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1552,1552,Wine,FALSE
 5,2024,1-Production,1-Production,1-Low Alcohol %,453,10224791,Wine,FALSE
 5,2024,1-Production,1-Production,2-Medium and High Alcohol %,111,2607129,Wine,FALSE
 5,2024,1-Production,1-Production,4-Artificially Carbonated Wine,26,161676,Wine,FALSE
@@ -5057,22 +5057,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 5,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 5,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,95,2396765,Wine,FALSE
 5,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,4075952,Wine,FALSE
-5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1282,934669764,Wine,FALSE
+5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1283,934694107,Wine,FALSE
 5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,534,10227836,Wine,FALSE
 5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,60,3253328,Wine,FALSE
 5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1153132,Wine,FALSE
 5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,341,24771989,Wine,FALSE
 5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,127,4155012,Wine,FALSE
-5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,946,174293802,Wine,FALSE
-5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1165,803937258,Wine,FALSE
+5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,947,174295037,Wine,FALSE
+5,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1166,803960366,Wine,FALSE
 6,2024,1-Production,0-Category Total,1-Production,1157,19189034,Wine,FALSE
 6,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2377,53085114,Wine,FALSE
 6,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2377,53085114,Wine,FALSE
 6,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,819,15458187,Wine,FALSE
 6,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,128,5926242,Wine,FALSE
-6,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3144,980947762,Wine,FALSE
-6,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3144,980947762,Wine,FALSE
-6,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3764,3764,Wine,FALSE
+6,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3145,980972288,Wine,FALSE
+6,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3145,980972288,Wine,FALSE
+6,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3765,3765,Wine,FALSE
 6,2024,1-Production,1-Production,1-Low Alcohol %,979,9638355,Wine,FALSE
 6,2024,1-Production,1-Production,2-Medium and High Alcohol %,203,3783624,Wine,FALSE
 6,2024,1-Production,1-Production,4-Artificially Carbonated Wine,63,224508,Wine,FALSE
@@ -5091,22 +5091,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 6,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,78,407771,Wine,FALSE
 6,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,112,2127458,Wine,FALSE
 6,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,26,3798784,Wine,FALSE
-6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2982,925797688,Wine,FALSE
+6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2983,925822214,Wine,FALSE
 6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1022,12091407,Wine,FALSE
 6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,92,2301899,Wine,FALSE
 6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,245,1428250,Wine,FALSE
 6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,636,33520341,Wine,FALSE
 6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,410,5808178,Wine,FALSE
-6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1947,194477509,Wine,FALSE
-6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2830,786470253,Wine,FALSE
+6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1948,194478722,Wine,FALSE
+6,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2831,786493566,Wine,FALSE
 7,2024,1-Production,0-Category Total,1-Production,463,10032014,Wine,FALSE
 7,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,913,43043548,Wine,FALSE
 7,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,913,43043548,Wine,FALSE
 7,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,424,11730297,Wine,FALSE
 7,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,115,5358660,Wine,FALSE
-7,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1304,898944998,Wine,FALSE
-7,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1304,898944998,Wine,FALSE
-7,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1534,1534,Wine,FALSE
+7,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1305,898960761,Wine,FALSE
+7,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1305,898960761,Wine,FALSE
+7,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1535,1535,Wine,FALSE
 7,2024,1-Production,1-Production,1-Low Alcohol %,431,2117267,Wine,FALSE
 7,2024,1-Production,1-Production,2-Medium and High Alcohol %,111,3676203,Wine,FALSE
 7,2024,1-Production,1-Production,4-Artificially Carbonated Wine,22,87749,Wine,FALSE
@@ -5125,22 +5125,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 7,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,27,626972,Wine,FALSE
 7,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,98,1961341,Wine,FALSE
 7,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,3397319,Wine,FALSE
-7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1258,852587680,Wine,FALSE
+7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1259,852603443,Wine,FALSE
 7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,526,11891040,Wine,FALSE
 7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,51,3041083,Wine,FALSE
 7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1222686,Wine,FALSE
 7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,340,25970972,Wine,FALSE
 7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,130,4231538,Wine,FALSE
-7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,949,179169391,Wine,FALSE
-7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1145,719775607,Wine,FALSE
+7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,950,179171025,Wine,FALSE
+7,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1146,719789736,Wine,FALSE
 8,2024,1-Production,0-Category Total,1-Production,463,20134749,Wine,FALSE
 8,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,935,47837908,Wine,FALSE
 8,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,935,47837908,Wine,FALSE
 8,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,423,13229613,Wine,FALSE
 8,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,121,7056038,Wine,FALSE
-8,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1305,861746723,Wine,FALSE
-8,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1305,861746723,Wine,FALSE
-8,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1536,1536,Wine,FALSE
+8,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1306,861762056,Wine,FALSE
+8,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1306,861762056,Wine,FALSE
+8,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1537,1537,Wine,FALSE
 8,2024,1-Production,1-Production,1-Low Alcohol %,426,13201751,Wine,FALSE
 8,2024,1-Production,1-Production,2-Medium and High Alcohol %,106,2975371,Wine,FALSE
 8,2024,1-Production,1-Production,4-Artificially Carbonated Wine,19,100623,Wine,FALSE
@@ -5159,22 +5159,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 8,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,24,489985,Wine,FALSE
 8,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,105,2519360,Wine,FALSE
 8,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,29,4536678,Wine,FALSE
-8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1259,815707526,Wine,FALSE
+8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1260,815722859,Wine,FALSE
 8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,529,11717918,Wine,FALSE
 8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,55,2277607,Wine,FALSE
 8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,122,1193856,Wine,FALSE
 8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,335,26128692,Wine,FALSE
 8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,127,4721125,Wine,FALSE
-8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,951,187602260,Wine,FALSE
-8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1142,674144463,Wine,FALSE
+8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,952,187603464,Wine,FALSE
+8,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1143,674158592,Wine,FALSE
 9,2024,1-Production,0-Category Total,1-Production,1319,101162227,Wine,FALSE
 9,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2304,54344213,Wine,FALSE
 9,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2304,54344213,Wine,FALSE
 9,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,786,13721928,Wine,FALSE
 9,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,124,6898115,Wine,FALSE
-9,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3061,932004613,Wine,FALSE
-9,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3061,932004613,Wine,FALSE
-9,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3695,3695,Wine,FALSE
+9,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3062,932019810,Wine,FALSE
+9,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3062,932019810,Wine,FALSE
+9,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,3696,3696,Wine,FALSE
 9,2024,1-Production,1-Production,1-Low Alcohol %,1157,93747753,Wine,FALSE
 9,2024,1-Production,1-Production,2-Medium and High Alcohol %,181,2615714,Wine,FALSE
 9,2024,1-Production,1-Production,4-Artificially Carbonated Wine,62,145534,Wine,FALSE
@@ -5193,22 +5193,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 9,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,73,496987,Wine,FALSE
 9,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,113,2684637,Wine,FALSE
 9,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,21,4213477,Wine,FALSE
-9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2885,876560858,Wine,FALSE
+9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2886,876576055,Wine,FALSE
 9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,984,12635526,Wine,FALSE
 9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,90,1959243,Wine,FALSE
 9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,244,1277668,Wine,FALSE
 9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,629,33986579,Wine,FALSE
 9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,400,5584739,Wine,FALSE
-9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1917,200454338,Wine,FALSE
-9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2736,731550276,Wine,FALSE
+9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1918,200455489,Wine,FALSE
+9,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2737,731564322,Wine,FALSE
 10,2024,1-Production,0-Category Total,1-Production,594,127002183,Wine,FALSE
 10,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,781,50434227,Wine,FALSE
 10,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,781,50434227,Wine,FALSE
 10,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,387,11765006,Wine,FALSE
 10,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,119,5291962,Wine,FALSE
-10,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1283,954486049,Wine,FALSE
-10,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1283,954486049,Wine,FALSE
-10,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1509,1509,Wine,FALSE
+10,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1284,954501223,Wine,FALSE
+10,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1284,954501223,Wine,FALSE
+10,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1510,1510,Wine,FALSE
 10,2024,1-Production,1-Production,1-Low Alcohol %,554,118138123,Wine,FALSE
 10,2024,1-Production,1-Production,2-Medium and High Alcohol %,104,5535108,Wine,FALSE
 10,2024,1-Production,1-Production,4-Artificially Carbonated Wine,16,111360,Wine,FALSE
@@ -5227,22 +5227,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 10,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,27,528115,Wine,FALSE
 10,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,103,2559976,Wine,FALSE
 10,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,27,2731986,Wine,FALSE
-10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1239,910218690,Wine,FALSE
+10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1240,910233864,Wine,FALSE
 10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,526,12143042,Wine,FALSE
 10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,54,2702230,Wine,FALSE
 10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,124,1061525,Wine,FALSE
 10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,333,25089876,Wine,FALSE
 10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,120,3270687,Wine,FALSE
-10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,913,177784590,Wine,FALSE
-10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1123,776701460,Wine,FALSE
+10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,914,177785718,Wine,FALSE
+10,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1124,776715506,Wine,FALSE
 11,2024,1-Production,0-Category Total,1-Production,640,70789183,Wine,FALSE
 11,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,798,44566755,Wine,FALSE
 11,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,798,44566755,Wine,FALSE
 11,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,388,10812702,Wine,FALSE
 11,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,112,5299371,Wine,FALSE
-11,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1294,979953209,Wine,FALSE
-11,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1294,979953209,Wine,FALSE
-11,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1520,1520,Wine,FALSE
+11,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1295,979968383,Wine,FALSE
+11,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1295,979968383,Wine,FALSE
+11,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,1521,1521,Wine,FALSE
 11,2024,1-Production,1-Production,1-Low Alcohol %,602,62936545,Wine,FALSE
 11,2024,1-Production,1-Production,2-Medium and High Alcohol %,102,4029129,Wine,FALSE
 11,2024,1-Production,1-Production,4-Artificially Carbonated Wine,14,187951,Wine,FALSE
@@ -5261,56 +5261,56 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 11,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,29,470015,Wine,FALSE
 11,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,98,2485641,Wine,FALSE
 11,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,23,2813730,Wine,FALSE
-11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1249,936995839,Wine,FALSE
+11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1250,937011013,Wine,FALSE
 11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,522,11046870,Wine,FALSE
 11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,54,2035552,Wine,FALSE
 11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,120,1250873,Wine,FALSE
 11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,339,24632263,Wine,FALSE
 11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,123,3991812,Wine,FALSE
-11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,912,177886601,Wine,FALSE
-11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1136,802066608,Wine,FALSE
-12,2024,1-Production,0-Category Total,1-Production,5965,134703846,Wine,FALSE
-12,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,6058,61303916,Wine,FALSE
-12,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,6058,61303916,Wine,FALSE
-12,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,2850,12782234,Wine,FALSE
+11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,913,177887729,Wine,FALSE
+11,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1137,802080654,Wine,FALSE
+12,2024,1-Production,0-Category Total,1-Production,5968,134719065,Wine,FALSE
+12,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,6060,61307569,Wine,FALSE
+12,2024,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,6060,61307569,Wine,FALSE
+12,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,2851,12782236,Wine,FALSE
 12,2024,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,183,5649162,Wine,FALSE
-12,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,7260,1100644954,Wine,FALSE
-12,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,7260,1100644954,Wine,FALSE
-12,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,9216,9216,Wine,FALSE
-12,2024,1-Production,1-Production,1-Low Alcohol %,5571,125821654,Wine,FALSE
+12,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,7265,1100720725,Wine,FALSE
+12,2024,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,7265,1100720725,Wine,FALSE
+12,2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,9224,9224,Wine,FALSE
+12,2024,1-Production,1-Production,1-Low Alcohol %,5574,125836872,Wine,FALSE
 12,2024,1-Production,1-Production,2-Medium and High Alcohol %,694,3929766,Wine,FALSE
 12,2024,1-Production,1-Production,4-Artificially Carbonated Wine,167,248386,Wine,FALSE
 12,2024,1-Production,1-Production,5-Sparkling Wine,314,1105121,Wine,FALSE
 12,2024,1-Production,1-Production,6-Hard Cider,778,3598919,Wine,FALSE
-12,2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,5639,53625642,Wine,FALSE
+12,2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,5641,53629295,Wine,FALSE
 12,2024,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1111,918198,Wine,FALSE
 12,2024,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,465,389164,Wine,FALSE
 12,2024,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,885,2324093,Wine,FALSE
 12,2024,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,945,4046818,Wine,FALSE
-12,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,5771,58882517,Wine,FALSE
+12,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,5773,58886170,Wine,FALSE
 12,2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,695,2421399,Wine,FALSE
-12,2024,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2642,8804850,Wine,FALSE
+12,2024,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2643,8804851,Wine,FALSE
 12,2024,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,,,Wine,TRUE
 12,2024,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,432,76545,Wine,FALSE
 12,2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,294,405179,Wine,FALSE
 12,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,158,2182685,Wine,FALSE
 12,2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,34,3466477,Wine,FALSE
-12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,6899,1053206021,Wine,FALSE
+12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,6904,1053281792,Wine,FALSE
 12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1763,12905388,Wine,FALSE
 12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,121,2392436,Wine,FALSE
 12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,398,1328048,Wine,FALSE
 12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,1021,24617892,Wine,FALSE
 12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,872,6195169,Wine,FALSE
-12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4458,183361962,Wine,FALSE
-12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6451,917282992,Wine,FALSE
+12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4462,183371278,Wine,FALSE
+12,2024,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6456,917349448,Wine,FALSE
 1,2025,1-Production,0-Category Total,1-Production,531,45973092,Wine,FALSE
 1,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,801,44164307,Wine,FALSE
 1,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,801,44164307,Wine,FALSE
 1,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,390,11086303,Wine,FALSE
 1,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,118,5928213,Wine,FALSE
-1,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1270,1019932238,Wine,FALSE
-1,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1270,1019932238,Wine,FALSE
-1,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1492,1492,Wine,FALSE
+1,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1271,1019953291,Wine,FALSE
+1,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1271,1019953291,Wine,FALSE
+1,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1493,1493,Wine,FALSE
 1,2025,1-Production,1-Production,1-Low Alcohol %,489,39982135,Wine,FALSE
 1,2025,1-Production,1-Production,2-Medium and High Alcohol %,102,2457036,Wine,FALSE
 1,2025,1-Production,1-Production,4-Artificially Carbonated Wine,14,66095,Wine,FALSE
@@ -5329,22 +5329,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 1,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,29,328280,Wine,FALSE
 1,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,103,2007165,Wine,FALSE
 1,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,28,3921048,Wine,FALSE
-1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1225,978333185,Wine,FALSE
+1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1226,978354238,Wine,FALSE
 1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,518,10915473,Wine,FALSE
 1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,58,2082700,Wine,FALSE
 1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,117,946631,Wine,FALSE
 1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,331,23621807,Wine,FALSE
 1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,124,4032442,Wine,FALSE
-1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,881,166373134,Wine,FALSE
-1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1123,853559104,Wine,FALSE
+1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,882,166374231,Wine,FALSE
+1,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1124,853579060,Wine,FALSE
 2,2025,1-Production,0-Category Total,1-Production,458,31991019,Wine,FALSE
 2,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,837,44780149,Wine,FALSE
 2,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,837,44780149,Wine,FALSE
 2,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,396,10402706,Wine,FALSE
 2,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,112,5492950,Wine,FALSE
-2,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1260,1001648419,Wine,FALSE
-2,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1260,1001648419,Wine,FALSE
-2,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1467,1467,Wine,FALSE
+2,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1261,1001669296,Wine,FALSE
+2,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1261,1001669296,Wine,FALSE
+2,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1468,1468,Wine,FALSE
 2,2025,1-Production,1-Production,1-Low Alcohol %,424,25514915,Wine,FALSE
 2,2025,1-Production,1-Production,2-Medium and High Alcohol %,103,2599017,Wine,FALSE
 2,2025,1-Production,1-Production,4-Artificially Carbonated Wine,17,128253,Wine,FALSE
@@ -5363,22 +5363,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 2,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,27,285615,Wine,FALSE
 2,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,97,1975651,Wine,FALSE
 2,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,28,3517300,Wine,FALSE
-2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1216,959645154,Wine,FALSE
+2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1217,959666031,Wine,FALSE
 2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,513,10923464,Wine,FALSE
 2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,57,1607030,Wine,FALSE
 2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,118,897343,Wine,FALSE
 2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,332,24497656,Wine,FALSE
 2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,120,4077773,Wine,FALSE
-2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,894,168558183,Wine,FALSE
-2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1121,833090235,Wine,FALSE
+2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,895,168559280,Wine,FALSE
+2,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1122,833110015,Wine,FALSE
 3,2025,1-Production,0-Category Total,1-Production,1248,29754058,Wine,FALSE
 3,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2296,49394149,Wine,FALSE
 3,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2296,49394149,Wine,FALSE
-3,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,796,12637968,Wine,FALSE
+3,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,796,12637970,Wine,FALSE
 3,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,118,4974690,Wine,FALSE
-3,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3052,1012340927,Wine,FALSE
-3,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3052,1012340927,Wine,FALSE
-3,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3673,3673,Wine,FALSE
+3,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3053,1012362918,Wine,FALSE
+3,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3053,1012362918,Wine,FALSE
+3,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3674,3674,Wine,FALSE
 3,2025,1-Production,1-Production,1-Low Alcohol %,1097,21532270,Wine,FALSE
 3,2025,1-Production,1-Production,2-Medium and High Alcohol %,213,3881942,Wine,FALSE
 3,2025,1-Production,1-Production,4-Artificially Carbonated Wine,68,172576,Wine,FALSE
@@ -5391,28 +5391,28 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 3,2025,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,387,2893022,Wine,FALSE
 3,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2185,48284713,Wine,FALSE
 3,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,208,1109436,Wine,FALSE
-3,2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,722,6840629,Wine,FALSE
+3,2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,722,6840631,Wine,FALSE
 3,2025,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,146,5479994,Wine,FALSE
 3,2025,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,191,28202,Wine,FALSE
 3,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,74,289144,Wine,FALSE
 3,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,104,1651061,Wine,FALSE
 3,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,3323629,Wine,FALSE
-3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2889,968200917,Wine,FALSE
+3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2890,968222908,Wine,FALSE
 3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,993,11479002,Wine,FALSE
 3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,93,1936912,Wine,FALSE
 3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,265,921306,Wine,FALSE
 3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,637,24831902,Wine,FALSE
 3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,399,4970888,Wine,FALSE
-3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1873,175867836,Wine,FALSE
-3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2753,836473090,Wine,FALSE
+3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1874,175868918,Wine,FALSE
+3,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2754,836493999,Wine,FALSE
 4,2025,1-Production,0-Category Total,1-Production,460,16532319,Wine,FALSE
 4,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,863,43708515,Wine,FALSE
 4,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,863,43708515,Wine,FALSE
 4,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,383,8695004,Wine,FALSE
 4,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,97,4009530,Wine,FALSE
-4,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1248,948590123,Wine,FALSE
-4,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1248,948590123,Wine,FALSE
-4,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1462,1462,Wine,FALSE
+4,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1249,948611625,Wine,FALSE
+4,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1249,948611625,Wine,FALSE
+4,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1463,1463,Wine,FALSE
 4,2025,1-Production,1-Production,1-Low Alcohol %,428,9721517,Wine,FALSE
 4,2025,1-Production,1-Production,2-Medium and High Alcohol %,111,3388751,Wine,FALSE
 4,2025,1-Production,1-Production,4-Artificially Carbonated Wine,21,209360,Wine,FALSE
@@ -5431,22 +5431,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 4,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 4,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,84,1559193,Wine,FALSE
 4,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,2450337,Wine,FALSE
-4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1204,906496627,Wine,FALSE
+4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1205,906518129,Wine,FALSE
 4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,514,10511188,Wine,FALSE
 4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,58,2768419,Wine,FALSE
 4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1137592,Wine,FALSE
 4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,329,24480638,Wine,FALSE
 4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,124,3195659,Wine,FALSE
-4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,881,177288918,Wine,FALSE
-4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1102,771301205,Wine,FALSE
+4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,882,177291008,Wine,FALSE
+4,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1103,771320617,Wine,FALSE
 5,2025,1-Production,0-Category Total,1-Production,456,8268597,Wine,FALSE
 5,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,857,42198985,Wine,FALSE
 5,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,857,42198985,Wine,FALSE
 5,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,386,10386586,Wine,FALSE
 5,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,100,4510181,Wine,FALSE
-5,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1240,909868501,Wine,FALSE
-5,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1240,909868501,Wine,FALSE
-5,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1456,1456,Wine,FALSE
+5,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1241,909889893,Wine,FALSE
+5,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1241,909889893,Wine,FALSE
+5,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1457,1457,Wine,FALSE
 5,2025,1-Production,1-Production,1-Low Alcohol %,422,2521092,Wine,FALSE
 5,2025,1-Production,1-Production,2-Medium and High Alcohol %,112,2521232,Wine,FALSE
 5,2025,1-Production,1-Production,4-Artificially Carbonated Wine,18,248510,Wine,FALSE
@@ -5465,22 +5465,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 5,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 5,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,90,1365797,Wine,FALSE
 5,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,17,3144384,Wine,FALSE
-5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1201,869606002,Wine,FALSE
+5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1202,869627394,Wine,FALSE
 5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,501,11118095,Wine,FALSE
 5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,56,1981787,Wine,FALSE
 5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1239485,Wine,FALSE
 5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,336,23075964,Wine,FALSE
 5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,123,2847168,Wine,FALSE
-5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,884,178593200,Wine,FALSE
-5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1092,731275301,Wine,FALSE
+5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,885,178595290,Wine,FALSE
+5,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1093,731294603,Wine,FALSE
 6,2025,1-Production,0-Category Total,1-Production,1088,14293686,Wine,FALSE
 6,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2322,50431602,Wine,FALSE
 6,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2322,50431602,Wine,FALSE
 6,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,771,10304232,Wine,FALSE
 6,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,99,4411337,Wine,FALSE
-6,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3023,908438768,Wine,FALSE
-6,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3023,908438768,Wine,FALSE
-6,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3662,3662,Wine,FALSE
+6,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,3024,908458617,Wine,FALSE
+6,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,3024,908458617,Wine,FALSE
+6,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3663,3663,Wine,FALSE
 6,2025,1-Production,1-Production,1-Low Alcohol %,919,8120915,Wine,FALSE
 6,2025,1-Production,1-Production,2-Medium and High Alcohol %,195,2142217,Wine,FALSE
 6,2025,1-Production,1-Production,4-Artificially Carbonated Wine,65,198229,Wine,FALSE
@@ -5499,22 +5499,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 6,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,75,204357,Wine,FALSE
 6,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,84,1269062,Wine,FALSE
 6,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,21,3142275,Wine,FALSE
-6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2862,864004624,Wine,FALSE
+6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2863,864024473,Wine,FALSE
 6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,969,11928792,Wine,FALSE
 6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,90,1665378,Wine,FALSE
 6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,267,1377219,Wine,FALSE
 6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,646,25527099,Wine,FALSE
 6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,392,3935657,Wine,FALSE
-6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1879,190572903,Wine,FALSE
-6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2725,717865864,Wine,FALSE
+6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1880,190573826,Wine,FALSE
+6,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2726,717884790,Wine,FALSE
 7,2025,1-Production,0-Category Total,1-Production,429,12835201,Wine,FALSE
 7,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,865,44343272,Wine,FALSE
 7,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,865,44343272,Wine,FALSE
 7,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,385,10309195,Wine,FALSE
 7,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,93,5279175,Wine,FALSE
-7,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1212,838769987,Wine,FALSE
-7,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1212,838769987,Wine,FALSE
-7,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1424,1424,Wine,FALSE
+7,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1213,838789525,Wine,FALSE
+7,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1213,838789525,Wine,FALSE
+7,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1425,1425,Wine,FALSE
 7,2025,1-Production,1-Production,1-Low Alcohol %,395,6977574,Wine,FALSE
 7,2025,1-Production,1-Production,2-Medium and High Alcohol %,113,1962705,Wine,FALSE
 7,2025,1-Production,1-Production,4-Artificially Carbonated Wine,23,317347,Wine,FALSE
@@ -5533,22 +5533,22 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 7,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 7,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,84,1262425,Wine,FALSE
 7,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,19,4016750,Wine,FALSE
-7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1173,796703234,Wine,FALSE
+7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1174,796722772,Wine,FALSE
 7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,481,10861055,Wine,FALSE
 7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,54,1761442,Wine,FALSE
 7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,122,1636395,Wine,FALSE
 7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,326,24534402,Wine,FALSE
 7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,120,3273458,Wine,FALSE
-7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,876,185381512,Wine,FALSE
-7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1072,653388475,Wine,FALSE
+7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,877,185382419,Wine,FALSE
+7,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1073,653407106,Wine,FALSE
 8,2025,1-Production,0-Category Total,1-Production,411,19355697,Wine,FALSE
 8,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,856,43326023,Wine,FALSE
 8,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,856,43326023,Wine,FALSE
 8,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,372,15436668,Wine,FALSE
 8,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,91,4393869,Wine,FALSE
-8,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1210,804594865,Wine,FALSE
-8,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1210,804594865,Wine,FALSE
-8,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1426,1426,Wine,FALSE
+8,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1211,804613491,Wine,FALSE
+8,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1211,804613491,Wine,FALSE
+8,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1427,1427,Wine,FALSE
 8,2025,1-Production,1-Production,1-Low Alcohol %,381,13322269,Wine,FALSE
 8,2025,1-Production,1-Production,2-Medium and High Alcohol %,96,2808819,Wine,FALSE
 8,2025,1-Production,1-Production,4-Artificially Carbonated Wine,17,88168,Wine,FALSE
@@ -5567,28 +5567,28 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 8,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 8,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,83,1013697,Wine,FALSE
 8,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,18,3380172,Wine,FALSE
-8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1169,763118256,Wine,FALSE
+8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1170,763136882,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,485,10405426,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,53,1810962,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,125,1699552,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,326,24445091,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,123,3115576,Wine,FALSE
 8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,885,188107354,Wine,FALSE
-8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1063,616487510,Wine,FALSE
+8,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1064,616506136,Wine,FALSE
 9,2025,1-Production,0-Category Total,1-Production,1209,87203177,Wine,FALSE
-9,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2271,52337913,Wine,FALSE
-9,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2271,52337913,Wine,FALSE
+9,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2272,52338265,Wine,FALSE
+9,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2272,52338265,Wine,FALSE
 9,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,727,11848928,Wine,FALSE
 9,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,103,4865493,Wine,FALSE
 9,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2949,868098940,Wine,FALSE
 9,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2949,868098940,Wine,FALSE
-9,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3592,3592,Wine,FALSE
+9,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,3593,3593,Wine,FALSE
 9,2025,1-Production,1-Production,1-Low Alcohol %,1052,78956326,Wine,FALSE
 9,2025,1-Production,1-Production,2-Medium and High Alcohol %,168,3445837,Wine,FALSE
 9,2025,1-Production,1-Production,4-Artificially Carbonated Wine,64,341407,Wine,FALSE
 9,2025,1-Production,1-Production,5-Sparkling Wine,82,1547331,Wine,FALSE
 9,2025,1-Production,1-Production,6-Hard Cider,254,2912276,Wine,FALSE
-9,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2073,45114611,Wine,FALSE
+9,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,2074,45114963,Wine,FALSE
 9,2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,466,649594,Wine,FALSE
 9,2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,246,556468,Wine,FALSE
 9,2025,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,449,1714534,Wine,FALSE
@@ -5610,19 +5610,19 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 9,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1849,191115129,Wine,FALSE
 9,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2663,676983810,Wine,FALSE
 10,2025,1-Production,0-Category Total,1-Production,546,119539164,Wine,FALSE
-10,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,758,49093766,Wine,FALSE
-10,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,758,49093766,Wine,FALSE
+10,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,758,49094301,Wine,FALSE
+10,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,758,49094301,Wine,FALSE
 10,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,344,9765637,Wine,FALSE
 10,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,92,3758925,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1210,907308488,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1210,907308488,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1210,907306486,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1210,907306486,Wine,FALSE
 10,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,1413,1413,Wine,FALSE
 10,2025,1-Production,1-Production,1-Low Alcohol %,514,110283838,Wine,FALSE
 10,2025,1-Production,1-Production,2-Medium and High Alcohol %,87,5804479,Wine,FALSE
 10,2025,1-Production,1-Production,4-Artificially Carbonated Wine,16,111660,Wine,FALSE
 10,2025,1-Production,1-Production,5-Sparkling Wine,22,1402581,Wine,FALSE
 10,2025,1-Production,1-Production,6-Hard Cider,55,1936605,Wine,FALSE
-10,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,712,43144147,Wine,FALSE
+10,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,712,43144682,Wine,FALSE
 10,2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,217,649338,Wine,FALSE
 10,2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,103,547404,Wine,FALSE
 10,2025,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,211,1979256,Wine,FALSE
@@ -5635,14 +5635,14 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 10,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 10,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,82,1511644,Wine,FALSE
 10,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,17,2247281,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1165,865947151,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,482,10105435,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1165,865950281,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,482,10100303,Wine,FALSE
 10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,53,3935033,Wine,FALSE
 10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,121,1512624,Wine,FALSE
 10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,323,22632285,Wine,FALSE
 10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,120,3175959,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,860,179931802,Wine,FALSE
-10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1069,727376686,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,860,179932826,Wine,FALSE
+10,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1069,727373660,Wine,FALSE
 11,2025,1-Production,0-Category Total,1-Production,569,68225784,Wine,FALSE
 11,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,726,40485020,Wine,FALSE
 11,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,726,40485020,Wine,FALSE
@@ -5677,40 +5677,40 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 11,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,116,3166934,Wine,FALSE
 11,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,848,171346300,Wine,FALSE
 11,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1066,758417570,Wine,FALSE
-12,2025,1-Production,0-Category Total,1-Production,5585,111880954,Wine,FALSE
-12,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,5720,55316733,Wine,FALSE
-12,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,5720,55316733,Wine,FALSE
-12,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,2622,11116057,Wine,FALSE
+12,2025,1-Production,0-Category Total,1-Production,5591,111893151,Wine,FALSE
+12,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,5724,55322460,Wine,FALSE
+12,2025,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,5724,55322460,Wine,FALSE
+12,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,2625,11116401,Wine,FALSE
 12,2025,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,137,3299291,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,6875,1046317409,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,6875,1046317409,Wine,FALSE
-12,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,8712,8712,Wine,FALSE
-12,2025,1-Production,1-Production,1-Low Alcohol %,5202,104737770,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,6881,1046351735,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,6881,1046351735,Wine,FALSE
+12,2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,8723,8723,Wine,FALSE
+12,2025,1-Production,1-Production,1-Low Alcohol %,5208,104749958,Wine,FALSE
 12,2025,1-Production,1-Production,2-Medium and High Alcohol %,569,2485639,Wine,FALSE
-12,2025,1-Production,1-Production,4-Artificially Carbonated Wine,173,291414,Wine,FALSE
+12,2025,1-Production,1-Production,4-Artificially Carbonated Wine,174,291423,Wine,FALSE
 12,2025,1-Production,1-Production,5-Sparkling Wine,266,1012290,Wine,FALSE
 12,2025,1-Production,1-Production,6-Hard Cider,742,3353842,Wine,FALSE
-12,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,5275,48408852,Wine,FALSE
-12,2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1058,889158,Wine,FALSE
-12,2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,461,655528,Wine,FALSE
+12,2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,5279,48414550,Wine,FALSE
+12,2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1059,889162,Wine,FALSE
+12,2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,463,655553,Wine,FALSE
 12,2025,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,892,1610950,Wine,FALSE
 12,2025,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,911,3752245,Wine,FALSE
-12,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,5428,53627384,Wine,FALSE
-12,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,695,1689349,Wine,FALSE
-12,2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2435,6771459,Wine,FALSE
+12,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,5432,53633054,Wine,FALSE
+12,2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,696,1689406,Wine,FALSE
+12,2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2437,6771614,Wine,FALSE
 12,2025,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,359,4148300,Wine,FALSE
 12,2025,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,415,43315,Wine,FALSE
-12,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,274,152982,Wine,FALSE
+12,2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,275,153172,Wine,FALSE
 12,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,122,1460984,Wine,FALSE
 12,2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,22,1838308,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,6534,988574277,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,6540,988608253,Wine,FALSE
 12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,1619,10523608,Wine,FALSE
 12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,112,3716848,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,413,1948993,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,414,1949342,Wine,FALSE
 12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,1003,36518778,Wine,FALSE
 12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,831,5034906,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4217,178123734,Wine,FALSE
-12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6097,868193675,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,4222,178139780,Wine,FALSE
+12,2025,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,6103,868211955,Wine,FALSE
 1,2026,1-Production,0-Category Total,1-Production,494,38677266,Wine,FALSE
 1,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,735,39089625,Wine,FALSE
 1,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,735,39089625,Wine,FALSE
@@ -5748,8 +5748,8 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 2,2026,1-Production,0-Category Total,1-Production,420,22543266,Wine,FALSE
 2,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,787,41276396,Wine,FALSE
 2,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,787,41276396,Wine,FALSE
-2,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,350,7857375,Wine,FALSE
-2,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,100,4317779,Wine,FALSE
+2,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,351,7858880,Wine,FALSE
+2,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,101,4319284,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1159,933196970,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1159,933196970,Wine,FALSE
 2,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1363,1363,Wine,FALSE
@@ -5765,11 +5765,11 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 2,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,81,2237178,Wine,FALSE
 2,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,773,39396705,Wine,FALSE
 2,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,44,1879692,Wine,FALSE
-2,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,321,5025614,Wine,FALSE
+2,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,322,5027119,Wine,FALSE
 2,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,52,2615523,Wine,FALSE
 2,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
 2,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-2,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,88,1457996,Wine,FALSE
+2,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,89,1459501,Wine,FALSE
 2,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,22,2859783,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1114,893455218,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,470,9471749,Wine,FALSE
@@ -5779,45 +5779,45 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 2,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,115,3417575,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,805,160920438,Wine,FALSE
 2,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1026,772276533,Wine,FALSE
-3,2026,1-Production,0-Category Total,1-Production,1165,26686319,Wine,FALSE
-3,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2181,50345726,Wine,FALSE
-3,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2181,50345726,Wine,FALSE
-3,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,747,9323572,Wine,FALSE
-3,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,117,5045970,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2868,940907143,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2868,940907143,Wine,FALSE
-3,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,3478,3478,Wine,FALSE
+3,2026,1-Production,0-Category Total,1-Production,1164,26686288,Wine,FALSE
+3,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2183,50348043,Wine,FALSE
+3,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2183,50348043,Wine,FALSE
+3,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,748,9330595,Wine,FALSE
+3,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,118,5052993,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2871,940948654,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2871,940948654,Wine,FALSE
+3,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,3482,3482,Wine,FALSE
 3,2026,1-Production,1-Production,1-Low Alcohol %,1012,20737426,Wine,FALSE
 3,2026,1-Production,1-Production,2-Medium and High Alcohol %,173,1509486,Wine,FALSE
 3,2026,1-Production,1-Production,4-Artificially Carbonated Wine,57,321418,Wine,FALSE
 3,2026,1-Production,1-Production,5-Sparkling Wine,84,1894228,Wine,FALSE
-3,2026,1-Production,1-Production,6-Hard Cider,257,2223761,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,1992,44775888,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,429,643385,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,244,611672,Wine,FALSE
+3,2026,1-Production,1-Production,6-Hard Cider,256,2223730,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,1993,44776312,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,430,643393,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,245,611756,Wine,FALSE
 3,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,457,930175,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,368,3384605,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2070,49202860,Wine,FALSE
-3,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,199,1142866,Wine,FALSE
-3,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,676,6447589,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,369,3386407,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2073,49205208,Wine,FALSE
+3,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,198,1142835,Wine,FALSE
+3,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,677,6454612,Wine,FALSE
 3,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,121,2567959,Wine,FALSE
 3,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
 3,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-3,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,103,1373649,Wine,FALSE
+3,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,104,1380672,Wine,FALSE
 3,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,24,3672321,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2702,898231917,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,908,10378866,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2704,898270800,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,909,10379387,Wine,FALSE
 3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,81,3467051,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,250,1758321,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,593,22707587,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,382,4363402,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1762,165211051,Wine,FALSE
-3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2582,775696092,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,251,1759467,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,594,22708110,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,383,4363839,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1764,165214568,Wine,FALSE
+3,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2584,775734086,Wine,FALSE
 4,2026,1-Production,0-Category Total,1-Production,427,15456165,Wine,FALSE
 4,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,808,42385248,Wine,FALSE
 4,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,808,42385248,Wine,FALSE
-4,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,353,8832038,Wine,FALSE
-4,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,103,5195876,Wine,FALSE
+4,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,354,8834002,Wine,FALSE
+4,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,104,5197840,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1136,869341219,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1136,869341219,Wine,FALSE
 4,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1350,1350,Wine,FALSE
@@ -5833,11 +5833,11 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 4,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,87,2610480,Wine,FALSE
 4,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,792,40749014,Wine,FALSE
 4,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,51,1636234,Wine,FALSE
-4,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,328,5962707,Wine,FALSE
+4,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,329,5964671,Wine,FALSE
 4,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,52,2334810,Wine,FALSE
 4,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
 4,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-4,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,92,1301379,Wine,FALSE
+4,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,93,1303343,Wine,FALSE
 4,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,21,3894497,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1096,830269132,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,457,9162846,Wine,FALSE
@@ -5847,81 +5847,81 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 4,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,114,3014050,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,802,158419204,Wine,FALSE
 4,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,1003,710922015,Wine,FALSE
-5,2026,1-Production,0-Category Total,1-Production,404,12457967,Wine,FALSE
-5,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,784,40717115,Wine,FALSE
-5,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,784,40717115,Wine,FALSE
-5,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,338,9798294,Wine,FALSE
-5,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,88,4118254,Wine,FALSE
-5,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1122,840911469,Wine,FALSE
-5,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1122,840911469,Wine,FALSE
+5,2026,1-Production,0-Category Total,1-Production,405,12458219,Wine,FALSE
+5,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,784,40716419,Wine,FALSE
+5,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,784,40716419,Wine,FALSE
+5,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,339,9804107,Wine,FALSE
+5,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,89,4124067,Wine,FALSE
+5,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1122,840911723,Wine,FALSE
+5,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1122,840911723,Wine,FALSE
 5,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1337,1337,Wine,FALSE
-5,2026,1-Production,1-Production,1-Low Alcohol %,370,7420058,Wine,FALSE
+5,2026,1-Production,1-Production,1-Low Alcohol %,371,7420310,Wine,FALSE
 5,2026,1-Production,1-Production,2-Medium and High Alcohol %,94,1380915,Wine,FALSE
 5,2026,1-Production,1-Production,4-Artificially Carbonated Wine,23,264435,Wine,FALSE
 5,2026,1-Production,1-Production,5-Sparkling Wine,39,1707046,Wine,FALSE
 5,2026,1-Production,1-Production,6-Hard Cider,55,1685513,Wine,FALSE
-5,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,747,35977668,Wine,FALSE
+5,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,747,35976971,Wine,FALSE
 5,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,207,535071,Wine,FALSE
 5,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,108,481796,Wine,FALSE
 5,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,202,1011152,Wine,FALSE
 5,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,87,2711428,Wine,FALSE
-5,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,769,39602327,Wine,FALSE
+5,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,769,39601631,Wine,FALSE
 5,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,46,1114788,Wine,FALSE
-5,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,314,5082210,Wine,FALSE
+5,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,315,5088023,Wine,FALSE
 5,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,54,4123319,Wine,FALSE
 5,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
 5,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-5,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,79,1402986,Wine,FALSE
+5,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,80,1408799,Wine,FALSE
 5,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,20,2715268,Wine,FALSE
-5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1085,803036855,Wine,FALSE
+5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1085,803037109,Wine,FALSE
 5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,450,9054848,Wine,FALSE
 5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,52,1505290,Wine,FALSE
 5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,132,1821480,Wine,FALSE
 5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,295,22257616,Wine,FALSE
 5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,115,3235379,Wine,FALSE
-5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,790,157946457,Wine,FALSE
-5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,996,682965012,Wine,FALSE
-6,2026,1-Production,0-Category Total,1-Production,992,14469671,Wine,FALSE
-6,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2152,46220492,Wine,FALSE
-6,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2152,46220492,Wine,FALSE
-6,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,705,9090819,Wine,FALSE
-6,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,111,4441770,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2703,830599365,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2703,830599365,Wine,FALSE
-6,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,3320,3320,Wine,FALSE
+5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,790,157946459,Wine,FALSE
+5,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,996,682965264,Wine,FALSE
+6,2026,1-Production,0-Category Total,1-Production,993,14474259,Wine,FALSE
+6,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,2157,46244193,Wine,FALSE
+6,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,2157,46244193,Wine,FALSE
+6,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,708,9099706,Wine,FALSE
+6,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,112,4450491,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2708,830655245,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2708,830655245,Wine,FALSE
+6,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,3327,3327,Wine,FALSE
 6,2026,1-Production,1-Production,1-Low Alcohol %,837,8009596,Wine,FALSE
 6,2026,1-Production,1-Production,2-Medium and High Alcohol %,178,2386387,Wine,FALSE
 6,2026,1-Production,1-Production,4-Artificially Carbonated Wine,57,131970,Wine,FALSE
 6,2026,1-Production,1-Production,5-Sparkling Wine,83,1788242,Wine,FALSE
-6,2026,1-Production,1-Production,6-Hard Cider,243,2153477,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,1955,40551006,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,448,640672,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,245,588789,Wine,FALSE
+6,2026,1-Production,1-Production,6-Hard Cider,244,2158065,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,1958,40571603,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,449,640683,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,246,588989,Wine,FALSE
 6,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,455,1054369,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,383,3385656,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2038,45708316,Wine,FALSE
-6,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,219,512176,Wine,FALSE
-6,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,651,6090300,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,385,3388549,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,2043,45731772,Wine,FALSE
+6,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,219,512422,Wine,FALSE
+6,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,654,6099186,Wine,FALSE
 6,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,124,2517581,Wine,FALSE
 6,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
 6,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-6,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,95,1440626,Wine,FALSE
+6,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,96,1449347,Wine,FALSE
 6,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,26,3001144,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2548,789376462,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,870,9894048,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2553,789428496,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,871,9894618,Wine,FALSE
 6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,77,2240867,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,257,1748109,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,582,23490433,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,357,3849447,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1704,164940066,Wine,FALSE
-6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2443,665659299,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,258,1749055,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,583,23490956,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,357,3851252,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1707,164946131,Wine,FALSE
+6,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2447,665709114,Wine,FALSE
 7,2026,1-Production,0-Category Total,1-Production,366,9259812,Wine,FALSE
 7,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,781,41138446,Wine,FALSE
 7,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,781,41138446,Wine,FALSE
 7,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,333,8188551,Wine,FALSE
 7,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,87,3833580,Wine,FALSE
-7,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1103,765449235,Wine,FALSE
-7,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1103,765449235,Wine,FALSE
+7,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1103,765449487,Wine,FALSE
+7,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1103,765449487,Wine,FALSE
 7,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1307,1307,Wine,FALSE
 7,2026,1-Production,1-Production,1-Low Alcohol %,335,2711448,Wine,FALSE
 7,2026,1-Production,1-Production,2-Medium and High Alcohol %,86,2991665,Wine,FALSE
@@ -5941,45 +5941,79 @@ CY_Month_Number,Year,Statistical_Group,Statistical_Category,Statistical_Detail,C
 7,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
 7,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,79,1018674,Wine,FALSE
 7,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,19,2814906,Wine,FALSE
-7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1067,725758302,Wine,FALSE
+7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1067,725758554,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,437,10481875,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,51,1882384,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,124,1701132,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,302,22479702,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,104,3145840,Wine,FALSE
 7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,788,165160629,Wine,FALSE
-7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,976,600288607,Wine,FALSE
-8,2026,1-Production,0-Category Total,1-Production,374,39753748,Wine,FALSE
-8,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,752,39790867,Wine,FALSE
-8,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,752,39790867,Wine,FALSE
-8,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,326,8353963,Wine,FALSE
-8,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,88,3790547,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1085,751631796,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1085,751631796,Wine,FALSE
-8,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1285,1285,Wine,FALSE
-8,2026,1-Production,1-Production,1-Low Alcohol %,347,33874468,Wine,FALSE
+7,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,976,600288859,Wine,FALSE
+8,2026,1-Production,0-Category Total,1-Production,377,39764774,Wine,FALSE
+8,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,755,39808802,Wine,FALSE
+8,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,755,39808802,Wine,FALSE
+8,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,328,8358917,Wine,FALSE
+8,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,89,3795499,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,1088,751740554,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1088,751740554,Wine,FALSE
+8,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,1289,1289,Wine,FALSE
+8,2026,1-Production,1-Production,1-Low Alcohol %,349,33874624,Wine,FALSE
 8,2026,1-Production,1-Production,2-Medium and High Alcohol %,76,2520977,Wine,FALSE
 8,2026,1-Production,1-Production,4-Artificially Carbonated Wine,15,222794,Wine,FALSE
 8,2026,1-Production,1-Production,5-Sparkling Wine,23,1640241,Wine,FALSE
-8,2026,1-Production,1-Production,6-Hard Cider,44,1495267,Wine,FALSE
-8,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,716,34883038,Wine,FALSE
+8,2026,1-Production,1-Production,6-Hard Cider,45,1506137,Wine,FALSE
+8,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,718,34890046,Wine,FALSE
 8,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,199,481203,Wine,FALSE
 8,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,98,511399,Wine,FALSE
-8,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,204,823617,Wine,FALSE
-8,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,83,3091609,Wine,FALSE
+8,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,205,823674,Wine,FALSE
+8,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,84,3102480,Wine,FALSE
 8,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,,,Wine,TRUE
 8,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,,,Wine,TRUE
-8,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,303,5263172,Wine,FALSE
+8,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,305,5268126,Wine,FALSE
 8,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,,,Wine,TRUE
 8,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,77,28925,Wine,FALSE
 8,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
-8,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,79,1279435,Wine,FALSE
+8,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,80,1284387,Wine,FALSE
 8,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,21,2511112,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1050,710549071,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,1053,710655763,Wine,FALSE
 8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,432,10853930,Wine,FALSE
 8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,49,2969519,Wine,FALSE
 8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,122,1393632,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,295,22828229,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,296,22830295,Wine,FALSE
 8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,102,3037415,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,770,164601674,Wine,FALSE
-8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,957,587030122,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,771,164605913,Wine,FALSE
+8,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,960,587134640,Wine,FALSE
+9,2026,1-Production,0-Category Total,1-Production,1092,85746929,Wine,FALSE
+9,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals,1918,46101580,Wine,FALSE
+9,2026,2-Withdrawals,0-Category Total,2-Taxable Withdrawals by Bulk vs Bottled,1918,46101580,Wine,FALSE
+9,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals,638,9317509,Wine,FALSE
+9,2026,2-Withdrawals,0-Category Total,3-Tax Free Withdrawals For Export,106,3950961,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period,2525,808950193,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,0-Category Total,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2525,808950193,Wine,FALSE
+9,2026,01-Count of IMs,01-Count of IMs,Number of Industry Members,3099,3099,Wine,FALSE
+9,2026,1-Production,1-Production,1-Low Alcohol %,955,80470354,Wine,FALSE
+9,2026,1-Production,1-Production,2-Medium and High Alcohol %,125,1601332,Wine,FALSE
+9,2026,1-Production,1-Production,4-Artificially Carbonated Wine,48,267157,Wine,FALSE
+9,2026,1-Production,1-Production,5-Sparkling Wine,73,1477957,Wine,FALSE
+9,2026,1-Production,1-Production,6-Hard Cider,221,1930128,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,1756,39982242,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,412,619998,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,233,530299,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,416,1243845,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,339,3725196,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,1820,45667792,Wine,FALSE
+9,2026,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,181,433788,Wine,FALSE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,585,6641817,Wine,FALSE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,112,2356341,Wine,FALSE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,,,Wine,TRUE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,,,Wine,TRUE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,94,1380605,Wine,FALSE
+9,2026,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,23,2570356,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,1-Low Alcohol %,2381,766179581,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,2-Medium Alcohol %,803,10693246,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,3-High Alcohol %,73,3282535,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,4-Artificially Carbonated Wine,246,1893485,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,5-Sparkling Wine,549,23299239,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period,6-Hard Cider,324,3602106,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,1-Bottled,1562,167540836,Wine,FALSE
+9,2026,4-Stocks on Hand End-of-Period,4-Stocks on Hand End-of-Period by Bulk vs Bottled,2-Bulk,2283,641409357,Wine,FALSE

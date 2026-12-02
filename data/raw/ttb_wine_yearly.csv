@@ -239,7 +239,7 @@ Year,Statistical_Group,Statistical_Category,Statistical_Detail,Count_IMs,Value,c
 2021,2-Withdrawals,3-Tax Free Withdrawals For Export,0-Category Total,327,88037496,Wine,FALSE
 2021,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,263,35260755,Wine,FALSE
 2021,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,95,52776741,Wine,FALSE
-2022,01-Count of IMs,01-Count of IMs,Number of Industry Members,9698,9698,Wine,FALSE
+2022,01-Count of IMs,01-Count of IMs,Number of Industry Members,9699,9699,Wine,FALSE
 2022,1-Production,1-Production,0-Category Total,7157,775347055,Wine,FALSE
 2022,1-Production,1-Production,1-Low Alcohol %,6690,660973886,Wine,FALSE
 2022,1-Production,1-Production,2-Medium and High Alcohol %,1146,51208511,Wine,FALSE
@@ -263,75 +263,75 @@ Year,Statistical_Group,Statistical_Category,Statistical_Detail,Count_IMs,Value,c
 2022,2-Withdrawals,3-Tax Free Withdrawals For Export,0-Category Total,353,76736754,Wine,FALSE
 2022,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,257,36033820,Wine,FALSE
 2022,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,126,40702933,Wine,FALSE
-2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,9807,9807,Wine,FALSE
-2023,1-Production,1-Production,0-Category Total,7119,771363696,Wine,FALSE
-2023,1-Production,1-Production,1-Low Alcohol %,6666,669317920,Wine,FALSE
+2023,01-Count of IMs,01-Count of IMs,Number of Industry Members,9810,9810,Wine,FALSE
+2023,1-Production,1-Production,0-Category Total,7120,771441217,Wine,FALSE
+2023,1-Production,1-Production,1-Low Alcohol %,6667,669385384,Wine,FALSE
 2023,1-Production,1-Production,2-Medium and High Alcohol %,1069,42369058,Wine,FALSE
-2023,1-Production,1-Production,4-Artificially Carbonated Wine,251,1702524,Wine,FALSE
-2023,1-Production,1-Production,5-Sparkling Wine,487,28502390,Wine,FALSE
+2023,1-Production,1-Production,4-Artificially Carbonated Wine,251,1712213,Wine,FALSE
+2023,1-Production,1-Production,5-Sparkling Wine,487,28502758,Wine,FALSE
 2023,1-Production,1-Production,6-Hard Cider,990,29471805,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,7302,630079741,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6848,550458375,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1464,9838084,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,566,3018496,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,1081,26616521,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,7302,630107658,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6848,550484282,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1464,9838429,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,566,3019850,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,1081,26616833,Wine,FALSE
 2023,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,1100,40148265,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,7302,630079741,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6949,614025972,Wine,FALSE
-2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,937,16053768,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,7302,630107658,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6949,614053702,Wine,FALSE
+2023,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,938,16053956,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals,0-Category Total,3444,143327670,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,3211,85109450,Wine,FALSE
-2023,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,584,51419794,Wine,FALSE
+2023,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,585,51419794,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,531,758772,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,369,6039653,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals For Export,0-Category Total,305,60916824,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,254,29250823,Wine,FALSE
 2023,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,73,31666001,Wine,FALSE
-2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,9611,9611,Wine,FALSE
-2024,1-Production,1-Production,0-Category Total,6881,655185516,Wine,FALSE
-2024,1-Production,1-Production,1-Low Alcohol %,6455,559543009,Wine,FALSE
+2024,01-Count of IMs,01-Count of IMs,Number of Industry Members,9618,9618,Wine,FALSE
+2024,1-Production,1-Production,0-Category Total,6884,655200735,Wine,FALSE
+2024,1-Production,1-Production,1-Low Alcohol %,6458,559558227,Wine,FALSE
 2024,1-Production,1-Production,2-Medium and High Alcohol %,1055,42386917,Wine,FALSE
 2024,1-Production,1-Production,4-Artificially Carbonated Wine,238,1760470,Wine,FALSE
 2024,1-Production,1-Production,5-Sparkling Wine,493,26758367,Wine,FALSE
 2024,1-Production,1-Production,6-Hard Cider,927,24736753,Wine,FALSE
-2024,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,7164,596301192,Wine,FALSE
-2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6738,522435455,Wine,FALSE
+2024,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,7166,596304560,Wine,FALSE
+2024,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6740,522438822,Wine,FALSE
 2024,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1382,9572986,Wine,FALSE
 2024,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,568,3276252,Wine,FALSE
 2024,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,1121,23561414,Wine,FALSE
 2024,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,1085,37455085,Wine,FALSE
-2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,7164,596301192,Wine,FALSE
-2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6828,571943178,Wine,FALSE
+2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,7166,596304560,Wine,FALSE
+2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6830,571946546,Wine,FALSE
 2024,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,932,24358014,Wine,FALSE
-2024,2-Withdrawals,3-Tax Free Withdrawals,0-Category Total,3311,156150500,Wine,FALSE
-2024,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,3079,94349760,Wine,FALSE
+2024,2-Withdrawals,3-Tax Free Withdrawals,0-Category Total,3312,156150502,Wine,FALSE
+2024,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,3080,94349762,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,561,55485645,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,541,998586,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,348,5316510,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals For Export,0-Category Total,292,68616806,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,254,27726932,Wine,FALSE
 2024,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,64,40889875,Wine,FALSE
-2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,9105,9105,Wine,FALSE
-2025,1-Production,1-Production,0-Category Total,6441,565852747,Wine,FALSE
-2025,1-Production,1-Production,1-Low Alcohol %,6045,484852178,Wine,FALSE
+2025,01-Count of IMs,01-Count of IMs,Number of Industry Members,9114,9114,Wine,FALSE
+2025,1-Production,1-Production,0-Category Total,6447,565864944,Wine,FALSE
+2025,1-Production,1-Production,1-Low Alcohol %,6051,484864367,Wine,FALSE
 2025,1-Production,1-Production,2-Medium and High Alcohol %,880,35509866,Wine,FALSE
-2025,1-Production,1-Production,4-Artificially Carbonated Wine,239,2408401,Wine,FALSE
+2025,1-Production,1-Production,4-Artificially Carbonated Wine,240,2408409,Wine,FALSE
 2025,1-Production,1-Production,5-Sparkling Wine,453,19915664,Wine,FALSE
 2025,1-Production,1-Production,6-Hard Cider,879,23166638,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,6795,559580433,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6365,491012674,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1307,8220283,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,578,4512110,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals,0-Category Total,6800,559587048,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals,1-Low Alcohol %,6370,491019259,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals,2-Medium and High Alcohol %,1308,8220287,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals,4-Artificially Carbonated Wine,580,4512135,Wine,FALSE
 2025,2-Withdrawals,2-Taxable Withdrawals,5-Sparkling Wine,1133,19825038,Wine,FALSE
 2025,2-Withdrawals,2-Taxable Withdrawals,6-Hard Cider,1038,36010328,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,6795,559580433,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6468,540887318,Wine,FALSE
-2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,904,18693115,Wine,FALSE
-2025,2-Withdrawals,3-Tax Free Withdrawals,0-Category Total,3105,130157797,Wine,FALSE
-2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2890,78921679,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,0-Category Total,6800,559587048,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,1-Bottled,6473,540893876,Wine,FALSE
+2025,2-Withdrawals,2-Taxable Withdrawals by Bulk vs Bottled,2-Bulk,905,18693172,Wine,FALSE
+2025,2-Withdrawals,3-Tax Free Withdrawals,0-Category Total,3108,130158144,Wine,FALSE
+2025,2-Withdrawals,3-Tax Free Withdrawals,1-Low Alcohol %,2892,78921835,Wine,FALSE
 2025,2-Withdrawals,3-Tax Free Withdrawals,2-Medium and High Alcohol %,484,47014022,Wine,FALSE
 2025,2-Withdrawals,3-Tax Free Withdrawals,4-Artificially Carbonated/Sparkling Wine,545,544269,Wine,FALSE
-2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,325,3677828,Wine,FALSE
+2025,2-Withdrawals,3-Tax Free Withdrawals,6-Hard Cider,326,3678018,Wine,FALSE
 2025,2-Withdrawals,3-Tax Free Withdrawals For Export,0-Category Total,253,54277455,Wine,FALSE
 2025,2-Withdrawals,3-Tax Free Withdrawals For Export,1-Bottled Exports,217,17610961,Wine,FALSE
 2025,2-Withdrawals,3-Tax Free Withdrawals For Export,2-Bulk Exports,57,36666495,Wine,FALSE
